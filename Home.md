@@ -1,12 +1,12 @@
 Nebula is a simple and full-featured light or dark color skin designed for Full HD TV screens.
 
-# Thanks
+### Thanks
 All the xbmc team and addon developers
 
-# Screenshots
+### Screenshots
 Some pictures of the skin: [Screenshots](http://forum.xbmc.org/showthread.php?tid=202711)
 
-# Special features & Supported Plugins
+### Special features & Supported Plugins
 
 * PleXBMC - http://wiki.xbmc.org/?title=Add-on:PleXBMC
 * Custom home items: Script.skinshortcuts - http://forum.xbmc.org/showthread.php?tid=178294
@@ -27,7 +27,7 @@ Some pictures of the skin: [Screenshots](http://forum.xbmc.org/showthread.php?ti
 * Mouse support
 
 
-# Install from GitHub
+### Install from GitHub
 If you can't wait for the official skin update in xbmc add-on repository, you can manually install the latest skin revision from GitHub. Here is how:
 
 1. Switch to the "Confluence" skin in Settings.
@@ -48,7 +48,7 @@ and delete every file starting with "skin.nebula"
 5. Download the zipped skin from [url=https://github.com/Tgxcorporation/skin.nebula/archive/master.zip]https://github.com/Tgxcorporation/skin.nebula/archive/master.zip[/url]
 6. Start XBMC and go to Settings -> Add-ons and select "Install from zipped file". Browse for the file downloaded in point n. 5 and press "ok". The updated skin should install.
 
-# Donations
+### Donations
 If you like this skin so much that you want to help a little bit, you can donate here (much appreciated):
 
 [url=https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=BQTJSRCZ8GWHY&lc=US&item_name=Skins%20by%20Tgx%20for%20Kodi%20Entertainment%20Center&item_number=Kodi&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donate_SM%2egif%3aNonHosted][img]https://www.paypal.com/en_US/i/btn/x-click-but04.gif[/img][/url] [url=https://pledgie.com/campaigns/25218][img]https://pledgie.com/campaigns/25218.png?skin_name=chrome[/img][/url]
