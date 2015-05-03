@@ -5,3 +5,5 @@ Do not warry. The Settings screen can still be accessed through the topbar. The 
 ![](http://i.imgur.com/I8L6BJM.jpg)
 
 Another way: just press "s" on your keyboard or select the exit item in the home menu and the shutdown menu pops up with the option for Settings.
+
+![](http://i.imgur.com/JkKNKlc.jpg)
