@@ -1,6 +1,6 @@
 The skin provides support for different fonts:
 
-#### Ubuntu Regular
+#### Ubuntu Regular / Medium
 It's the default font used by the skin. 
 - Home Page: http://font.ubuntu.com/#charset-regular
 - Licence: https://launchpad.net/ubuntu-font-licence
@@ -9,13 +9,12 @@ It's the default font used by the skin.
     - Greek
     - Cyrillic
 
-#### Ubuntu Medium
-- Home Page: http://font.ubuntu.com/#charset-medium
-- Licence: https://launchpad.net/ubuntu-font-licence
+#### Asap Regular
+It's a fixed width font.
+- Home Page: https://www.google.com/fonts/specimen/Asap
+- Licence: http://scripts.sil.org/OFL
 - Supported unicode ranges: 
     - Latin
-    - Greek
-    - Cyrillic
 
 #### DejaVuSans
 It supports a fairly number of character sets.
