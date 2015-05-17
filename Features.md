@@ -1,4 +1,4 @@
-* PleXBMC - http://wiki.xbmc.org/?title=Add-on:PleXBMC
+* PleXBMC - https://github.com/hippojay/plugin.video.plexbmc
 * Custom home items: Script.skinshortcuts - http://forum.xbmc.org/showthread.php?tid=178294
 * CdArt for Movies, TV Series, MusicVideos: Artwork Downloader - http://wiki.xbmc.org/index.php?title=Add-on:Artwork_Downloader
 * CdArt for Music: CdArt Manager - http://wiki.xbmc.org/index.php?title=Add-on:CdART_Manager
