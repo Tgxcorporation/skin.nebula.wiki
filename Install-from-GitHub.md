@@ -15,7 +15,9 @@ If you can't wait for the official skin update in Kodi add-on repository, you ca
     * OpenELEC -> /storage/.kodi/addons/packages/
     * Windows XP, 7, 8 -> %appdata%\kodi\addons\packages\
 
-- Download the zipped skin for **KODI 16 JARVIS** from https://github.com/Tgxcorporation/skin.nebula/archive/master.zip
+- Download the zipped skin for **KODI 17 KRYPTON** from https://github.com/Tgxcorporation/skin.nebula/archive/master.zip
+
+- Download the zipped skin for **KODI 16 JARVIS** from https://github.com/Tgxcorporation/skin.nebula/archive/jarvis.zip
 
 - Download the zipped skin for **KODI 15 ISENGARD** from https://github.com/Tgxcorporation/skin.nebula/archive/isengard.zip
 
