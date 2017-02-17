@@ -13,7 +13,7 @@ If you can't wait for the official skin update in Kodi add-on repository, you ca
     * Linux -> ~/.kodi/addons/packages/
     * Mac OS X -> /Users/<your_user_name>/Library/Application Support/kodi/addons/packages/
     * OpenELEC -> /storage/.kodi/addons/packages/
-    * Windows XP, 7, 8 -> %appdata%\kodi\addons\packages\
+    * Windows XP, 7, 8, 10 -> %appdata%\kodi\addons\packages\
 
 - Download the zipped skin for **KODI 17 KRYPTON** from https://github.com/Tgxcorporation/skin.nebula/archive/master.zip
 
