@@ -1,6 +1,6 @@
 If you can't wait for the official skin update in Kodi add-on repository, you can manually install the latest skin revision from GitHub. Here is how:
 
-* Switch to the "Confluence" skin in Settings.
+* Switch to the "Confluence" or the "Estuary" skin in Settings.
 
 * Uninstall "Nebula" from installed Addons.
 
