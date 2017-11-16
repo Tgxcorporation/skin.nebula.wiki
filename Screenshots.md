@@ -1,32 +1,29 @@
-#### Horizontal Home White:
-![](http://i.imgur.com/UVLYuNY.jpg)
+#### Horizontal Home:
+![](https://github.com/Tgxcorporation/skin.nebula/raw/master/screenshots/screenshot01.jpg)
 
-#### Home Shelf White:
-![](http://i.imgur.com/oznoC91.jpg)
-
-#### Horizontal Home Black:
-![](http://i.imgur.com/ffE9hd4.jpg)
+#### Vertical Home:
+![](https://github.com/Tgxcorporation/skin.nebula/raw/master/screenshots/screenshot02.jpg)
 
 #### Large List View:
-![](http://i.imgur.com/lK4Gib3.jpg)
+![](https://github.com/Tgxcorporation/skin.nebula/raw/master/screenshots/screenshot03.jpg)
 
-#### Icons View:
-![](http://i.imgur.com/jTxB5Y3.jpg)
+#### Wall View:
+![](https://github.com/Tgxcorporation/skin.nebula/raw/master/screenshots/screenshot04.jpg)
 
-#### Card List View:
-![](http://i.imgur.com/pwAVbYT.jpg)
+#### Panel View:
+![](https://github.com/Tgxcorporation/skin.nebula/raw/master/screenshots/screenshot05.jpg)
 
-#### Left Menu + List View:
-![](http://i.imgur.com/Z4PaP8b.jpg)
+#### Fanart View:
+![](https://github.com/Tgxcorporation/skin.nebula/raw/master/screenshots/screenshot06.jpg)
 
 #### Cover Wrap View:
-![](http://i.imgur.com/i3TBJrG.jpg)
+![](https://github.com/Tgxcorporation/skin.nebula/raw/master/screenshots/screenshot07.jpg)
 
-#### Weather:
-![](http://i.imgur.com/lGCCBz1.jpg)
+#### List View:
+![](https://github.com/Tgxcorporation/skin.nebula/raw/master/screenshots/screenshot08.jpg)
 
 #### EPG:
-![](http://i.imgur.com/PWf9LqK.jpg)
+![](https://github.com/Tgxcorporation/skin.nebula/raw/master/screenshots/screenshot09.jpg)
 
 #### Video OSD:
-![](http://i.imgur.com/WluenfW.jpg)
+![](https://github.com/Tgxcorporation/skin.nebula/raw/master/screenshots/screenshot10.jpg)
