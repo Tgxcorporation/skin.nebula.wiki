@@ -1,7 +1,7 @@
 # Nebula skin for Kodi
 Simple and full-featured light or dark color skin designed for Full HD TV screens.
 
-![](http://i.imgur.com/UVLYuNY.jpg)
+![](https://github.com/Tgxcorporation/skin.nebula/raw/master/screenshots/screenshot01.jpg)
 
 &nbsp;
 ## Credits
